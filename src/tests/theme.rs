@@ -18,6 +18,24 @@ fn parse_theme_preset_supports_ocean_and_forest() {
 }
 
 #[test]
+fn every_preset_syntax_theme_exists_in_theme_set() {
+    use crate::theme::current_syntect_theme;
+
+    let _guard = lock_theme_test_state();
+    let original = current_theme_preset();
+    // build_theme_set() is exactly what main() renders with (syntect defaults +
+    // the embedded Dracula theme), so this guards every preset, Dracula included.
+    let ts = crate::theme::build_theme_set();
+    for preset in THEME_PRESETS {
+        set_theme_preset(preset);
+        // Panics with a key-not-found if the preset names a syntect theme
+        // that is not present in the app's theme set.
+        let _ = current_syntect_theme(&ts);
+    }
+    set_theme_preset(original);
+}
+
+#[test]
 fn theme_presets_are_in_alphabetical_order() {
     let labels: Vec<_> = THEME_PRESETS
         .iter()

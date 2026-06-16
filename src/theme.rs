@@ -9,6 +9,9 @@ pub(crate) enum ThemePreset {
     Forest = 1,
     OceanDark = 2,
     SolarizedDark = 3,
+    GitHubLight = 4,
+    SolarizedLight = 5,
+    Dracula = 6,
 }
 
 impl Default for ThemePreset {
@@ -407,21 +410,258 @@ pub(crate) const SOLARIZED_DARK_THEME: AppTheme = AppTheme {
     },
 };
 
+pub(crate) const GITHUB_LIGHT_THEME: AppTheme = AppTheme {
+    syntax_theme_name: "InspiredGitHub",
+    ui: UiTheme {
+        toc_bg: Color::Rgb(246, 248, 250),
+        toc_border: Color::Rgb(208, 215, 222),
+        content_bg: Color::Rgb(255, 255, 255),
+        scrollbar_hover: Color::Rgb(9, 105, 218),
+        status_bg: Color::Rgb(246, 248, 250),
+        status_separator: Color::Rgb(140, 149, 159),
+        status_brand_fg: Color::Rgb(255, 255, 255),
+        status_brand_bg: Color::Rgb(9, 105, 218),
+        status_filename_fg: Color::Rgb(31, 35, 40),
+        status_filename_bg: Color::Rgb(234, 238, 242),
+        status_watch_fg: Color::Rgb(26, 127, 55),
+        status_watch_bg: Color::Rgb(218, 243, 224),
+        status_reloaded_fg: Color::Rgb(255, 255, 255),
+        status_reloaded_bg: Color::Rgb(26, 127, 55),
+        status_search_fg: Color::Rgb(154, 103, 0),
+        status_search_bg: Color::Rgb(255, 248, 197),
+        status_success_fg: Color::Rgb(26, 127, 55),
+        status_success_bg: Color::Rgb(218, 243, 224),
+        status_warning_fg: Color::Rgb(154, 103, 0),
+        status_error_fg: Color::Rgb(207, 34, 46),
+        status_error_bg: Color::Rgb(255, 235, 233),
+        status_shortcut_fg: Color::Rgb(101, 109, 118),
+        status_percent_fg: Color::Rgb(9, 105, 218),
+        toc_header_fg: Color::Rgb(101, 109, 118),
+        toc_active_bg: Color::Rgb(218, 238, 255),
+        toc_inactive_bg: Color::Rgb(246, 248, 250),
+        toc_accent: Color::Rgb(9, 105, 218),
+        toc_index_inactive: Color::Rgb(110, 119, 129),
+        toc_primary_active: Color::Rgb(31, 35, 40),
+        toc_primary_inactive: Color::Rgb(87, 96, 106),
+        toc_secondary_inactive: Color::Rgb(110, 119, 129),
+        toc_secondary_text_active: Color::Rgb(49, 57, 66),
+        toc_secondary_text_inactive: Color::Rgb(87, 96, 106),
+    },
+    markdown: MarkdownTheme {
+        search_highlight_bg: Color::Rgb(255, 223, 93),
+        code_gutter: Color::Rgb(140, 149, 159),
+        blockquote_marker: Color::Rgb(208, 215, 222),
+        list_level_1: Color::Rgb(26, 127, 55),
+        list_level_2: Color::Rgb(9, 105, 218),
+        list_level_3: Color::Rgb(130, 80, 223),
+        ordered_list: Color::Rgb(26, 127, 55),
+        table_border: Color::Rgb(208, 215, 222),
+        table_separator: Color::Rgb(175, 184, 193),
+        table_header: Color::Rgb(31, 35, 40),
+        table_cell: Color::Rgb(49, 57, 66),
+        heading_1: Color::Rgb(9, 105, 218),
+        heading_2: Color::Rgb(26, 127, 55),
+        heading_3: Color::Rgb(154, 103, 0),
+        heading_4: Color::Rgb(5, 80, 174),
+        heading_other: Color::Rgb(87, 96, 106),
+        heading_underline: Color::Rgb(216, 222, 228),
+        code_frame: Color::Rgb(208, 215, 222),
+        code_label: Color::Rgb(101, 109, 118),
+        inline_code_fg: Color::Rgb(149, 56, 0),
+        inline_code_bg: Color::Rgb(239, 241, 243),
+        rule: Color::Rgb(208, 215, 222),
+        link_icon: Color::Rgb(9, 105, 218),
+        link_text: Color::Rgb(9, 105, 218),
+        blockquote_text: Color::Rgb(101, 109, 118),
+        text: Color::Rgb(31, 35, 40),
+        strong_text: Color::Rgb(15, 17, 22),
+        latex_inline_fg: Color::Rgb(130, 80, 223),
+        latex_inline_bg: Color::Rgb(243, 238, 255),
+        latex_block_fg: Color::Rgb(97, 49, 191),
+        mermaid_keyword: Color::Rgb(26, 127, 55),
+        mermaid_arrow: Color::Rgb(87, 96, 106),
+        mermaid_label: Color::Rgb(9, 105, 218),
+        mermaid_block_fg: Color::Rgb(49, 57, 66),
+    },
+};
+
+pub(crate) const SOLARIZED_LIGHT_THEME: AppTheme = AppTheme {
+    syntax_theme_name: "Solarized (light)",
+    ui: UiTheme {
+        toc_bg: Color::Rgb(238, 232, 213),
+        toc_border: Color::Rgb(147, 161, 161),
+        content_bg: Color::Rgb(253, 246, 227),
+        scrollbar_hover: Color::Rgb(38, 139, 210),
+        status_bg: Color::Rgb(238, 232, 213),
+        status_separator: Color::Rgb(101, 123, 131),
+        status_brand_fg: Color::Rgb(253, 246, 227),
+        status_brand_bg: Color::Rgb(38, 139, 210),
+        status_filename_fg: Color::Rgb(88, 110, 117),
+        status_filename_bg: Color::Rgb(224, 216, 190),
+        status_watch_fg: Color::Rgb(133, 153, 0),
+        status_watch_bg: Color::Rgb(221, 226, 196),
+        status_reloaded_fg: Color::Rgb(253, 246, 227),
+        status_reloaded_bg: Color::Rgb(133, 153, 0),
+        status_search_fg: Color::Rgb(181, 137, 0),
+        status_search_bg: Color::Rgb(240, 231, 193),
+        status_success_fg: Color::Rgb(42, 161, 152),
+        status_success_bg: Color::Rgb(216, 228, 213),
+        status_warning_fg: Color::Rgb(181, 137, 0),
+        status_error_fg: Color::Rgb(220, 50, 47),
+        status_error_bg: Color::Rgb(246, 221, 214),
+        status_shortcut_fg: Color::Rgb(101, 123, 131),
+        status_percent_fg: Color::Rgb(38, 139, 210),
+        toc_header_fg: Color::Rgb(101, 123, 131),
+        toc_active_bg: Color::Rgb(224, 216, 190),
+        toc_inactive_bg: Color::Rgb(238, 232, 213),
+        toc_accent: Color::Rgb(38, 139, 210),
+        toc_index_inactive: Color::Rgb(147, 161, 161),
+        toc_primary_active: Color::Rgb(7, 54, 66),
+        toc_primary_inactive: Color::Rgb(88, 110, 117),
+        toc_secondary_inactive: Color::Rgb(147, 161, 161),
+        toc_secondary_text_active: Color::Rgb(7, 54, 66),
+        toc_secondary_text_inactive: Color::Rgb(101, 123, 131),
+    },
+    markdown: MarkdownTheme {
+        search_highlight_bg: Color::Rgb(238, 228, 170),
+        code_gutter: Color::Rgb(147, 161, 161),
+        blockquote_marker: Color::Rgb(108, 113, 196),
+        list_level_1: Color::Rgb(133, 153, 0),
+        list_level_2: Color::Rgb(38, 139, 210),
+        list_level_3: Color::Rgb(101, 123, 131),
+        ordered_list: Color::Rgb(133, 153, 0),
+        table_border: Color::Rgb(147, 161, 161),
+        table_separator: Color::Rgb(131, 148, 150),
+        table_header: Color::Rgb(38, 139, 210),
+        table_cell: Color::Rgb(88, 110, 117),
+        heading_1: Color::Rgb(38, 139, 210),
+        heading_2: Color::Rgb(42, 161, 152),
+        heading_3: Color::Rgb(181, 137, 0),
+        heading_4: Color::Rgb(88, 110, 117),
+        heading_other: Color::Rgb(101, 123, 131),
+        heading_underline: Color::Rgb(147, 161, 161),
+        code_frame: Color::Rgb(147, 161, 161),
+        code_label: Color::Rgb(101, 123, 131),
+        inline_code_fg: Color::Rgb(203, 75, 22),
+        inline_code_bg: Color::Rgb(238, 232, 213),
+        rule: Color::Rgb(147, 161, 161),
+        link_icon: Color::Rgb(38, 139, 210),
+        link_text: Color::Rgb(38, 139, 210),
+        blockquote_text: Color::Rgb(101, 123, 131),
+        text: Color::Rgb(88, 110, 117),
+        strong_text: Color::Rgb(7, 54, 66),
+        latex_inline_fg: Color::Rgb(108, 113, 196),
+        latex_inline_bg: Color::Rgb(236, 230, 240),
+        latex_block_fg: Color::Rgb(108, 113, 196),
+        mermaid_keyword: Color::Rgb(42, 161, 152),
+        mermaid_arrow: Color::Rgb(38, 139, 210),
+        mermaid_label: Color::Rgb(133, 153, 0),
+        mermaid_block_fg: Color::Rgb(88, 110, 117),
+    },
+};
+
+// Official Dracula palette (https://draculatheme.com/contribute):
+//   bg #282a36  bg-darker #21222c  current-line #44475a  fg #f8f8f2
+//   comment #6272a4  cyan #8be9fd  green #50fa7b  orange #ffb86c
+//   pink #ff79c6  purple #bd93f9  red #ff5555  yellow #f1fa8c
+// Code-block tokens come from the embedded official Dracula.tmTheme (below);
+// these map the same palette onto leaf's UI + markdown roles.
+pub(crate) const DRACULA_THEME: AppTheme = AppTheme {
+    syntax_theme_name: "Dracula",
+    ui: UiTheme {
+        toc_bg: Color::Rgb(33, 34, 44),
+        toc_border: Color::Rgb(68, 71, 90),
+        content_bg: Color::Rgb(40, 42, 54),
+        scrollbar_hover: Color::Rgb(189, 147, 249),
+        status_bg: Color::Rgb(33, 34, 44),
+        status_separator: Color::Rgb(98, 114, 164),
+        status_brand_fg: Color::Rgb(40, 42, 54),
+        status_brand_bg: Color::Rgb(189, 147, 249),
+        status_filename_fg: Color::Rgb(248, 248, 242),
+        status_filename_bg: Color::Rgb(68, 71, 90),
+        status_watch_fg: Color::Rgb(80, 250, 123),
+        status_watch_bg: Color::Rgb(35, 51, 41),
+        status_reloaded_fg: Color::Rgb(40, 42, 54),
+        status_reloaded_bg: Color::Rgb(80, 250, 123),
+        status_search_fg: Color::Rgb(241, 250, 140),
+        status_search_bg: Color::Rgb(58, 56, 32),
+        status_success_fg: Color::Rgb(80, 250, 123),
+        status_success_bg: Color::Rgb(35, 51, 41),
+        status_warning_fg: Color::Rgb(255, 184, 108),
+        status_error_fg: Color::Rgb(255, 85, 85),
+        status_error_bg: Color::Rgb(58, 32, 32),
+        status_shortcut_fg: Color::Rgb(98, 114, 164),
+        status_percent_fg: Color::Rgb(189, 147, 249),
+        toc_header_fg: Color::Rgb(98, 114, 164),
+        toc_active_bg: Color::Rgb(68, 71, 90),
+        toc_inactive_bg: Color::Rgb(33, 34, 44),
+        toc_accent: Color::Rgb(189, 147, 249),
+        toc_index_inactive: Color::Rgb(86, 88, 105),
+        toc_primary_active: Color::Rgb(248, 248, 242),
+        toc_primary_inactive: Color::Rgb(138, 141, 158),
+        toc_secondary_inactive: Color::Rgb(86, 88, 105),
+        toc_secondary_text_active: Color::Rgb(248, 248, 242),
+        toc_secondary_text_inactive: Color::Rgb(138, 141, 158),
+    },
+    markdown: MarkdownTheme {
+        search_highlight_bg: Color::Rgb(74, 68, 32),
+        code_gutter: Color::Rgb(86, 88, 105),
+        blockquote_marker: Color::Rgb(98, 114, 164),
+        list_level_1: Color::Rgb(80, 250, 123),
+        list_level_2: Color::Rgb(139, 233, 253),
+        list_level_3: Color::Rgb(189, 147, 249),
+        ordered_list: Color::Rgb(80, 250, 123),
+        table_border: Color::Rgb(68, 71, 90),
+        table_separator: Color::Rgb(86, 88, 105),
+        table_header: Color::Rgb(255, 121, 198),
+        table_cell: Color::Rgb(216, 216, 224),
+        heading_1: Color::Rgb(189, 147, 249),
+        heading_2: Color::Rgb(255, 121, 198),
+        heading_3: Color::Rgb(139, 233, 253),
+        heading_4: Color::Rgb(80, 250, 123),
+        heading_other: Color::Rgb(255, 184, 108),
+        heading_underline: Color::Rgb(68, 71, 90),
+        code_frame: Color::Rgb(86, 88, 105),
+        code_label: Color::Rgb(98, 114, 164),
+        inline_code_fg: Color::Rgb(255, 121, 198),
+        inline_code_bg: Color::Rgb(52, 55, 70),
+        rule: Color::Rgb(68, 71, 90),
+        link_icon: Color::Rgb(139, 233, 253),
+        link_text: Color::Rgb(139, 233, 253),
+        blockquote_text: Color::Rgb(98, 114, 164),
+        text: Color::Rgb(248, 248, 242),
+        strong_text: Color::Rgb(255, 255, 255),
+        latex_inline_fg: Color::Rgb(189, 147, 249),
+        latex_inline_bg: Color::Rgb(45, 42, 62),
+        latex_block_fg: Color::Rgb(189, 147, 249),
+        mermaid_keyword: Color::Rgb(255, 121, 198),
+        mermaid_arrow: Color::Rgb(98, 114, 164),
+        mermaid_label: Color::Rgb(80, 250, 123),
+        mermaid_block_fg: Color::Rgb(139, 233, 253),
+    },
+};
+
 pub(crate) const DEFAULT_PRESET: ThemePreset = ThemePreset::OceanDark;
-pub(crate) const THEME_PRESETS: [ThemePreset; 4] = [
+pub(crate) const THEME_PRESETS: [ThemePreset; 7] = [
     ThemePreset::Arctic,
+    ThemePreset::Dracula,
     ThemePreset::Forest,
+    ThemePreset::GitHubLight,
     ThemePreset::OceanDark,
     ThemePreset::SolarizedDark,
+    ThemePreset::SolarizedLight,
 ];
 static CURRENT_PRESET: AtomicU8 = AtomicU8::new(DEFAULT_PRESET as u8);
 
 pub(crate) fn parse_theme_preset(name: &str) -> Option<ThemePreset> {
     match name {
         "arctic" => Some(ThemePreset::Arctic),
+        "dracula" => Some(ThemePreset::Dracula),
         "ocean" | "ocean-dark" | "dark" => Some(ThemePreset::OceanDark),
         "forest" => Some(ThemePreset::Forest),
         "solarized" | "solarized-dark" => Some(ThemePreset::SolarizedDark),
+        "github" | "github-light" => Some(ThemePreset::GitHubLight),
+        "solarized-light" => Some(ThemePreset::SolarizedLight),
         _ => None,
     }
 }
@@ -429,9 +669,12 @@ pub(crate) fn parse_theme_preset(name: &str) -> Option<ThemePreset> {
 pub(crate) fn theme_preset_label(preset: ThemePreset) -> &'static str {
     match preset {
         ThemePreset::Arctic => "Arctic",
+        ThemePreset::Dracula => "Dracula",
         ThemePreset::OceanDark => "Ocean Dark",
         ThemePreset::Forest => "Forest",
         ThemePreset::SolarizedDark => "Solarized Dark",
+        ThemePreset::GitHubLight => "GitHub Light",
+        ThemePreset::SolarizedLight => "Solarized Light",
     }
 }
 
@@ -445,9 +688,12 @@ pub(crate) fn theme_preset_index(preset: ThemePreset) -> usize {
 pub(crate) fn theme_by_preset(preset: ThemePreset) -> &'static AppTheme {
     match preset {
         ThemePreset::Arctic => &ARCTIC_THEME,
+        ThemePreset::Dracula => &DRACULA_THEME,
         ThemePreset::OceanDark => &OCEAN_DARK_THEME,
         ThemePreset::Forest => &FOREST_THEME,
         ThemePreset::SolarizedDark => &SOLARIZED_DARK_THEME,
+        ThemePreset::GitHubLight => &GITHUB_LIGHT_THEME,
+        ThemePreset::SolarizedLight => &SOLARIZED_LIGHT_THEME,
     }
 }
 
@@ -461,6 +707,9 @@ pub(crate) fn current_theme_preset() -> ThemePreset {
         1 => ThemePreset::Forest,
         2 => ThemePreset::OceanDark,
         3 => ThemePreset::SolarizedDark,
+        4 => ThemePreset::GitHubLight,
+        5 => ThemePreset::SolarizedLight,
+        6 => ThemePreset::Dracula,
         _ => DEFAULT_PRESET,
     }
 }
@@ -471,4 +720,19 @@ pub(crate) fn app_theme() -> &'static AppTheme {
 
 pub(crate) fn current_syntect_theme(themes: &ThemeSet) -> &Theme {
     &themes.themes[app_theme().syntax_theme_name]
+}
+
+// Official Dracula syntax theme, bundled because syntect's load_defaults() does
+// not ship it. Source: github.com/dracula/sublime (Zeno Rocha), MIT.
+const DRACULA_TMTHEME: &[u8] = include_bytes!("../assets/Dracula.tmTheme");
+
+// The ThemeSet the app actually renders with: syntect's bundled defaults plus
+// the embedded Dracula theme. Used by main() and the preset-resolution test, so
+// every preset's syntax_theme_name is guaranteed to resolve.
+pub(crate) fn build_theme_set() -> ThemeSet {
+    let mut themes = ThemeSet::load_defaults();
+    if let Ok(dracula) = ThemeSet::load_from_reader(&mut std::io::Cursor::new(DRACULA_TMTHEME)) {
+        themes.themes.insert("Dracula".to_string(), dracula);
+    }
+    themes
 }

@@ -11,7 +11,7 @@
 # Command-line arguments always take priority over this file.
 
 # Color theme
-# Available: arctic, forest, ocean, solarized-dark
+# Available: arctic, dracula, forest, ocean, solarized-dark, github, solarized-light
 # Default: ocean
 theme = "ocean"
 

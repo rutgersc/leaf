@@ -1,7 +1,7 @@
 use anyhow::{bail, Context, Result};
 use ratatui::{backend::CrosstermBackend, Terminal};
 use std::{fs::OpenOptions, io, io::IsTerminal, io::Read, io::Write, path::PathBuf};
-use syntect::{highlighting::ThemeSet, parsing::SyntaxSet};
+use syntect::parsing::SyntaxSet;
 
 mod app;
 mod cli;
@@ -161,7 +161,7 @@ fn main() -> Result<()> {
     let watch = watch_from_cli || (watch_from_config && is_file_input);
 
     let ss = SyntaxSet::load_defaults_newlines();
-    let ts = ThemeSet::load_defaults();
+    let ts = theme::build_theme_set();
     let theme = current_syntect_theme(&ts).clone();
     runtime::debug_log(
         debug_input,

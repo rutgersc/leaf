@@ -26,7 +26,7 @@ pub(crate) fn usage_text() -> &'static str {
      \x20 -h, --help                 Show this help message and exit\n\
      \x20 -V, --version              Show version information and exit\n\
      \x20 -w, --watch                Watch the file for changes and reload automatically\n\
-     \x20     --theme <PRESET>       Set color theme (arctic|forest|ocean|solarized-dark)\n\
+     \x20     --theme <PRESET>       Set color theme (arctic|dracula|forest|ocean|solarized-dark|github|solarized-light)\n\
      \x20 -e, --editor <NAME>        Set external editor (nano|vim|code|subl|emacs)\n\
      \x20     --picker               Open the file browser picker\n\
      \x20     --config               Open configuration file in editor\n\
